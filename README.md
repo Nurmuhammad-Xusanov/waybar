@@ -1,0 +1,1 @@
+To use this waybar config properly, use script music script too. Wirte your won script or use mine. Mine is on hyprland-conf repository, check on my profile
